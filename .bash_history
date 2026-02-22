@@ -135,3 +135,58 @@ pm2 start app.js
 find ~ -name "app.js"
 cd /home/ubuntu/myapp
 pm2 start app.js
+sudo apt install git -y
+[200~git clone https://github.com/yourusername/your-repo.git
+~[200~git clone https://github.com/yourusername/your-repo.git
+~git clone https://github.com/shubham73799/your-repo.git
+nano app.js
+pm2 start app.js
+pm2 save
+pm2 startup
+cd ~
+git init
+git add .
+git commit -m 
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/shubham73799/travelmemory.git
+git push -u origin main
+nano .gitignore
+git add .gitignore
+git commit -m "Add .gitignore to exclude sensitive files"
+git push
+nano README.md
+git add README.md
+git commit -m "Add README"
+git push
+pm2 restart app.js
+pm2 logs
+nano /var/www/html/index.html
+sudo nano /var/www/html/index.html
+sudo systemctl restart nginx
+sudo nano /etc/nginx/sites-available/default
+sudo systemctl restart nginx
+sudo nano /etc/nginx/sites-available/default
+sudo nginx -t
+sudo systemctl restart nginx
+ssh -i your-key.pem ec2-user@your-ec2-public-ip
+sudo lsof -i :80
+sudo systemctl start nginx
+sudo systemctl enable nginx
+sudo systemctl start apache2
+curl -I http://localhost/
+sudo nano /etc/nginx/sites-available/default
+sudo systemctl restart nginx
+sudo nano /etc/nginx/sites-available/default
+sudo nginx -t
+sudo systemctl restart nginx
+curl -I travelmemory-alb-748129709.ap-south-1.elb.amazonaws.com
+sudo systemctl status nginx
+sudo systemctl restart nginx
+sudo lsof -i :80
+curl -I http://localhost
+curl -I http://3.110.46.123
+curl -I travelmemory-alb-v2-966306459.ap-south-1.elb.amazonaws.com
+nslookup travelmemory-alb-v2-966306459.ap-south-1.elb.amazonaws.com
+dig travelmemory-alb-v2-966306459.ap-south-1.elb.amazonaws.com
+curl -I http://travelmemory-alb-v2-966306459.ap-south-1.elb.amazonaws.com
